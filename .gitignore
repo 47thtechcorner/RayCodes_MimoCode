@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large model formats and weights
+*.bin
+*.gguf
+*.onnx
+*.pkl
+*.model
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local system config / temporary files
+.mimocode/
+.gemini/
+.system_generated/
+*.log
